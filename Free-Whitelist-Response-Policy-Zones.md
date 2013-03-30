@@ -8,6 +8,10 @@ While the Alexa Top Sites is not perfect for this use, it is a great free founda
 
 These [helper scripts](https://github.com/secure411dotorg/rpzone/tree/master/scripts) will update an RPZone for you that is based on the Alexa top 5000. You can adjust the number to your taste. Bear in mind that Alexa is a *slowly changing* data set and that it benefits *you* to add delay into any changes to your whitelist. Delay may help you prevent whitelist gaming. For this reason we select a long period of time between pulling updates from Alexa.
 
+### Benefit by Sharing Whitelist Zones
+
+Sharing your own whitelist refinement zone back will help everyone avoid false positives and could prevent the domains important to you from being accidentally blocked by others. Trusted community members sharing their whitelists holds the potential to quickly fill in any gaps in a "web domains only" type of list such as Alexa.
+
 ### Whitelist refinement ideas
 
 Much more can be done with the Alexa data and the data available in your own network and logs. We can take a larger sample of Alexa and do statistical analysis on it, creating a whitelist that also includes domains older than one year, or only those registered through certain registrars, or only those hosting within certain IP address space. Your whitelist can be further expanded by creating rpz-nsdname rules or rpz-nsip rules based on authoritative name server hosts used by certain segments of the Alexa or other Internet popularity databases. There's even the possibility of using rpz-ip rules to whitelist some swaths of IP space based on resolving Alexa DNS records. 
