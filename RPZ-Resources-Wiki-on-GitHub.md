@@ -8,6 +8,6 @@
 
 * Response Policy Zones http://en.wikipedia.org/wiki/Response_policy_zone
 
-* List of free Response Policy Zones
+* [List of free Response Policy Zones](https://github.com/secure411dotorg/rpzone/wiki/Free-Response-Policy-Zones)
 
-* List of commercial Response Policy Zones
+* [List of commercial Response Policy Zones](https://github.com/secure411dotorg/rpzone/wiki/Commercial-Response-Policy-Zones)
