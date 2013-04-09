@@ -16,3 +16,13 @@ including:
 * what to look for in logs
 
 * testing
+
+* [How to fix rndc errors](http://ubuntuforums.org/showthread.php?t=1543750)
+
+* [BIND docs](https://www.isc.org/software/bind/documentation)
+
+* [zytrax masters](http://www.zytrax.com/books/dns/ch7/zone.html#masters) FIXME find in BIND docs
+
+* [zytrax update policy](http://www.zytrax.com/books/dns/ch7/xfer.html) FIXME find in BIND docs
+
+* [man nsupdate](http://linux.die.net/man/1/nsupdate)
