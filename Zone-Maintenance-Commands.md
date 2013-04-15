@@ -1,5 +1,16 @@
-FIXME: explain usage of commands for zone maintenance
+FIXME explain usage of commands for zone maintenance
 including:
+
+***
+dumpdb
+
+The zonename.db files may be in a binary format or a non-flat text format. This command:
+
+rndc dumpdb -zones
+
+will create a file called named_dump.db which is in a flat text file format. 
+
+***
 
 ###freeze
 
