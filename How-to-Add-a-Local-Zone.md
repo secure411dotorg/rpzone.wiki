@@ -26,19 +26,33 @@ Add a line within the response-policy clause for your new zone such as:
 zone "replace-this" policy GIVEN;
 `
 
+###Plan how you will update your zone
+
+We show two methods here: 
+
+* a batch method which creates (or replaces) the entire zone: assemble_dname_zone.sh
+
+VS
+
+* incremental insertion or deletion: nsupdate
+
+#####Only use the batch method the first time you create the zone and in rare cases of corruption or complete wipe out of a zone. 
+
+nsupdate can be used to insert or delete large numbers of hosts going forward. It is the correct, best, fastest way to maintain your zone on a day to day or minute to minute basis. Design both your automated and manual zone modifications to be done using nsupdate.
+
 ###Initialize your zone file
 
-**Steps:**
+The helper script /opt/rpzone/scripts/assemble_dname_zone.sh takes an input file of hosts you want to list in your RPZone, adds the required header, and attempts validation of the assembled zone file. 
 
-#1. Format initial hosts or CIDRs as a zone file
+#####1. Format initial hosts or CIDRs as a zone file
 
-#2. Trial validation of your formatted zone file
+#####2. Trial validation of your formatted zone file
 
-#3. Restart BIND to load your new zone
+#####3. Restart BIND to load your new zone
 
-#4. Check logs for errors or success messages
+#####4. Check logs for errors or success messages
 
-#5. Test queries
+#####5. Test queries
 
 
 ###Use nsupdate to add and remove records
