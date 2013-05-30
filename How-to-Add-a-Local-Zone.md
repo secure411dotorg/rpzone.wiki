@@ -42,7 +42,7 @@ nsupdate can be used to insert or delete large numbers of hosts going forward. I
 
 ###Initialize your zone file
 
-The helper script /opt/rpzone/scripts/assemble_dname_zone.sh takes an input file of hosts you want to list in your RPZone, adds the required header, and attempts validation of the assembled zone file. 
+The helper script [/opt/rpzone/scripts/assemble_dname_zone.sh](https://github.com/secure411dotorg/rpzone/blob/master/scripts/assemble_dname_zone.sh) takes an input file of hosts you want to list in your RPZone, adds the required header, and attempts validation of the assembled zone file. 
 
 #####1. Format initial hosts or CIDRs as a zone file
 
