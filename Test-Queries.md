@@ -1,4 +1,6 @@
 ```
+ubuntu@ip-10-122-247-156:/opt/rpzone/scripts$ /opt/rpzone/scripts/nsupdate_zone.sh add example2.com alexa5000
+
 Outgoing update query:
 ;; ->>HEADER<<- opcode: UPDATE, status: NOERROR, id:      0
 ;; flags:; ZONE: 0, PREREQ: 0, UPDATE: 0, ADDITIONAL: 0
