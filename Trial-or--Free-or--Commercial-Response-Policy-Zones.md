@@ -2,7 +2,7 @@
 
 * Spamhaus DBL via RPZ http://www.spamhaus.org/news/article/669/
 
-* Dissect Cyber RPZone.us https://service.dissectcyber.com/rpz/
+* Dissect Cyber RPZone.us https://service.dissectcyber.com/
 
 * (We need an RPZ specific page to link to for the other commercial RPZ providers)
 
