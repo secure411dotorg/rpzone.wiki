@@ -10,3 +10,7 @@
 
 * InternetIdentity.com (need link)
 
+To be announced soon:
+
+* GURBL (Neil Schwartzman)
+
