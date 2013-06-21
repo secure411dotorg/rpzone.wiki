@@ -42,7 +42,7 @@ will create a file called named_dump.db which is in a flat text file format.
 
 See [How do I flush or delete incorrect records from my recursive server cache?](https://kb.isc.org/article/AA-01002)
 
-```If you know the records that are wrong, then you may be able to delete them from cache without restarting your nameserver or flushing the entire cache:
+``If you know the records that are wrong, then you may be able to delete them from cache without restarting your nameserver or flushing the entire cache:
 Flush the cache for a specific name (available since BIND 9.3)
 rndc flushname name [view]
 This flushes entries matching the specific name both from the main cache and from the Address Database (ADB) where named tracks the status of authoritative servers that it has queried.
@@ -58,5 +58,5 @@ rndc flush
 The advantage of this is that there is no need to know which entries need to be cleared - they all will be.  The disadvantage is that clearing the entire cache will cause a subsequent flood of iterative queries in order to repopulate the cache with frequently-accessed records and server information.  Flushing the entire cache clears all resource records (RRs), bad cache (for DNSSEC-validation failures) and also the ADB.
 Restart the named daemon.
 Bad Cache is not cleared by rndc flushtree
-Bad Cache is where DNSSEC-validation failures are held.  Currently, the only way to clear validation failures before they expire normally is to flush the entire cache, identify the name and apply rndc flushname or to restart named.```
+Bad Cache is where DNSSEC-validation failures are held.  Currently, the only way to clear validation failures before they expire normally is to flush the entire cache, identify the name and apply rndc flushname or to restart named.
 
