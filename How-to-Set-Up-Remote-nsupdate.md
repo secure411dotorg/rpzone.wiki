@@ -57,3 +57,10 @@ Restart BIND and monitor the log to see if everything is ok. (Shift-F in less wi
 Your log name and location may be different.
 
 Test and watch the logs the ddns logging channel points to on the machine receiving nsupdates.
+
+#####Not yet researched possible clarifying references
+
+[ddns](http://www.electromech.info/dynamic-bind-dns-with-nsupdate.html)
+
+[ibm ddns](http://publib.boulder.ibm.com/infocenter/zos/v1r11/index.jsp?topic=/com.ibm.zos.r11.halu101/nsup1.htm)
+
