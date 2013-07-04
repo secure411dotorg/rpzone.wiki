@@ -8,3 +8,26 @@ The word HOST is literal; do not replace it with something else. Your zone name 
 
 Copy these two files to both the machine with BIND that you plan to send updates to, and the machine(s) with nsupdate that you plan to send updates from. ( This may be wrong; I will check with the authors and clarify this. )
 
+On the machine that will receive updates (where the zone file is hosted, the master location for the zone), create a file /etc/bind/named.conf.keys, containing:
+
+```key name-of-your-zone-here {
+    algorithm HMAC-MD5;
+    secret "COPY HASH FROM KEY FILE HERE";
+};```
+
+Add an include line to your named.conf.local file such as:
+
+```include "/etc/bind/named.conf.keys";```
+
+Add this section within your zone definition in named.rpzones:
+
+```    allow-update{
+                    localhost;
+                    key hits-rsg;
+                };```
+
+Restart BIND and monitor the log to see if everything is ok. (Shift-F in less will jump to the end, ctrl-C will stop tailing and allow you to scroll back up and look for the point where BIND restarted)
+
+/etc/init.d/bind9 restart;less /var/log/named/named.log
+
+Your log name and location may be different.
