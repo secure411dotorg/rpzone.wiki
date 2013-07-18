@@ -12,7 +12,11 @@ One way to maintain ACLs for your zones is creating a file called named.acl whic
 In your named.acl file:
 
 `
+... other acl groups
 myresolvers {n.n.n.2; n.n.n.3; n.n.n.4; n.n.n.5; n.n.n.6; n.n.n.7; n.n.n.8;}; // List all your slaves here
+masters "dissect-cyber" { 1.2.3.4/32; };
+masters "otherzone_masters" { 1.2.3.4/32; };
+... etc
 `
 
 #####allow-transfer
@@ -20,6 +24,7 @@ myresolvers {n.n.n.2; n.n.n.3; n.n.n.4; n.n.n.5; n.n.n.6; n.n.n.7; n.n.n.8;}; //
 ```bash
 zone "dc-cidr" {
 	type slave;
+        masters { dissect-cyber; }; // Must match a name in your named.acl file
 	file "/opt/rpz-deliverables/dc-cidr.db"; // The path to your zone files
 	allow-query { superadmin; myresolvers; mytrustedfriends; }; // Your ACL group names
 	allow-transfer { superadmin; myresolvers; mytrustedfriends; }; 
@@ -33,6 +38,7 @@ Your slaves need to know when new data is available to minimize propagation time
 ```bash
 zone "dc-cidr" {
 	type slave;
+        masters { dissect-cyber; }; // Must match a name in your named.acl file
 	file "/opt/rpz-deliverables/dc-cidr.db"; // The path to your zone files
 	allow-query { superadmin; myresolvers; mytrustedfriends; }; // Your ACL group names
 	allow-transfer { superadmin; myresolvers; mytrustedfriends; }; 
