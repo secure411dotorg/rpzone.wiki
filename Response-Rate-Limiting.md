@@ -9,7 +9,7 @@ To avoid this, rate limit your DNS server responses. Legitimate queries to your 
 
 ####Where to get Response Rate Limiting
 
-If you want to test the feature before deploying to production, or you want to run your DNS server from Amazon Web Services, try the AMI we created for RPZ + RRL.
+If you want to test the feature before deploying to production, or you want to run your DNS server from Amazon Web Services, try the AMI we created for RPZ + RRL. (Search community AMIs in your http://aws.amazon.com ec2 console for the term rpzone.)
 
 [RedBarn.org](http://www.redbarn.org/dns/ratelimits) provides the simple instructions of how to configure RRL and a link to the mailing list interest group. A list of DNS server software that supports response rate limiting is also kept on that page.
 
