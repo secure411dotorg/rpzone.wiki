@@ -14,7 +14,7 @@ will create a file called named_dump.db which is in a flat text file format.
 
 ###freeze
 
-###unfreeze
+###thaw
 
 * when bind9 restart is required
 
