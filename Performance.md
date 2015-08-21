@@ -1,6 +1,7 @@
 A machine with 16 cores and 24 GB RAM:
 
-```sh run.sh rpz
+```
+~$: sh run.sh rpz
 S:rpz:Thu Apr 11 10:06:55 EDT 2013
 T:rpz:1:A
 A:System test rpz
@@ -24,7 +25,8 @@ E:rpz:Thu Apr 11 10:07:05 EDT 2013
 
 A t1.micro AWS instance, 1 core and 256MB RAM
 
-```sh run.sh rpz
+```
+~$: sh run.sh rpz
 S:rpz:Fri Mar 22 15:46:50 UTC 2013
 T:rpz:1:A
 A:System test rpz
